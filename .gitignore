@@ -1,0 +1,17 @@
+.vscode
+.idea
+.nvim-spell
+dist/
+test/files/certs
+test/files/certsSibling
+test/files/kubeConfigSibling
+run.sh
+
+# Output of the go coverage tool
+*.xml
+*.html
+*.txt
+*.out
+
+# binary
+cert-exporter
